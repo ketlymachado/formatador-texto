@@ -1,6 +1,8 @@
 function formatarTexto(texto) {
-  // TODO: implementar
-  return texto;
+  var textoFormatado = texto
+  textoFormatado.
+
+  return textoFormatado ;
 }
 
 module.exports = formatarTexto;
